@@ -1,31 +1,31 @@
 MarkdowneyJr User Guide
 =======================
 
-[Go to main page]()
-[Go to Customization Guide](Customization Guide wiki).
+[Go to main page](https://github.com/boson-joe/markdowneyJR/wiki)<br>
+[Go to Customization Guide](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Customization-Guide).
 
-This is a user guide to the [**MarkdowneyJr**]() Vim plugin.
+This is a user guide to the [**MarkdowneyJr**](https://github.com/boson-joe/markdowneyJR) Vim plugin.
 
 -----
 
 Table of contents
-+ [Remaps](Remaps below)
-+ [Formatting](Formatting below)
-+ [A little bit more advanced remaps](Advanced below)
++ [Remaps](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-User-Guide#remaps)
++ [Formatting](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-User-Guide#formatting)
++ [A little bit more advanced remaps](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-User-Guide#a-little-bit-more-advanced-remaps)
 
 -----
 
 Remaps
 ------
 
-Markdown has a few syntactical [rules](MARKDOWN SYNTAX) for formatting text, and the [plugin](REPO link) provides separate commands for different rules. You don't need to remap the commands (although [you can](Exact commands remaps), if you want), all you need to do to start using the plugin is to define one normal and one visual remaps for something that looks like `<Plug>MarkdowneyJrLeader`. You can map this thing to anything you want in the way you set your other remaps. For example, you can write the following in your `vimrc`:
+Markdown has a few syntactical [rules](https://www.markdownguide.org/) for formatting text, and the [plugin](https://github.com/boson-joe/markdowneyJR) provides separate commands for different rules. You don't need to remap the commands (although [you can](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-User-Guide#a-little-bit-more-advanced-remaps), if you want), all you need to do to start using the plugin is to define one normal and one visual remaps for something that looks like `<Plug>MarkdowneyJrLeader`. You can map this thing to anything you want in the way you set your other remaps. For example, you can write the following in your `vimrc`:
 
     :nmap <leader>m <Plug>MarkdowneyJrLeader
     :vmap <leader>m <Plug>MarkdowneyJrLeader
 
 The above would set the "<plugin's leader>" (lets call it that way further on) to '<leader>m'. After that you will need to prepend all the plugins` keys with this stroke. By the way, the above mentioned remaps are used by the plugin as defaults in case you decide to omit this step and remap nothing, provided that you haven't remapped '<leader>m' to something else - in such a case keystrokes won't work, sorry.
 
-You can also remap particular commands to your liking - please see the [relevant section](Exact commands remaps) below.
+You can also remap particular commands to your liking - please see the [relevant section](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-User-Guide#a-little-bit-more-advanced-remaps) below.
 
 
 Formatting
@@ -99,4 +99,4 @@ You can remap individual commands if you want to. Here is a list of what you nee
 
 -----
 
-[Go up](Top of the page)
+[Go up](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-User-Guide#markdowneyjr-user-guide)
