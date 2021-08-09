@@ -1,18 +1,18 @@
 MarkdowneyJr Customization Guide
 ================================
 
-[Go to main page]()<br>
-[Go to User Guide]()<br>
+[Go to main page](https://github.com/boson-joe/markdowneyJR/wiki)<br>
+[Go to User Guide](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-User-Guide)<br>
 
-This is a Customization Guide to the [**MarkdowneyJr**]() Vim plugin.
+This is a Customization Guide to the [**MarkdowneyJr**](https://github.com/boson-joe/markdowneyJR) Vim plugin.
 
 -----
 
 Table of contents
 -----------------
 
-+ [Links contents](Links contents below)
-+ [Remaps](Remaps below)
++ [Links contents](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Customization-Guide#link-contents)
++ [Remaps](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Customization-Guide#remaps)
 
 -----
 
@@ -20,7 +20,7 @@ Table of contents
 Link contents
 -------------
 
-When the plugin [transforms](User Guide transformation part) text into markdown links, it uses functions to determine which path to prepend to the resulting filename. By default, the plugin sets it to the directory of the file being edited for regular links, and '/Img' directory in the directory of the file being edited for image links. You can either turn it off if you don't want to bother with defining your own functions (there will be just an empty space in a place where the path goes), or, well, define your own functions. 
+When the plugin [transforms](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-User-Guide#formatting) text into markdown links, it uses functions to determine which path to prepend to the resulting filename. By default, the plugin sets it to the directory of the file being edited for regular links, and '/Img' directory in the directory of the file being edited for image links. You can either turn it off if you don't want to bother with defining your own functions (there will be just an empty space in a place where the path goes), or, well, define your own functions. 
 
 To make the plugin put nothing in place where path goes, you need to define one or both of the following variables in your `vimrc`:
 
@@ -52,10 +52,10 @@ After that you will have all regular links in a form that you want. Repeat the s
 Remaps
 ------
 
-Please refer to [the relevant section](Remaps in User Guide) of the User Guide to see how you could interact with the plugin and how to set remaps to your liking.
+Please refer to the relevant sections of the User Guide [here](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-User-Guide#remaps) and [here](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-User-Guide#a-little-bit-more-advanced-remaps) to see how you could interact with the plugin and how to set remaps to your liking.
 
 
 -----
 
-[Go up](Top of the page)
+[Go up](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Customization-Guide#markdowneyjr-customization-guide)
 
