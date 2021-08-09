@@ -49,10 +49,4 @@ Contacts
 You can find plugin devs's contacts on the [Contacts](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-contacts) page.
 
 -----
-[Go up]()
-
-
-
------
-
-[Go up](Top of the page)
+[Go up](https://github.com/boson-joe/markdowneyJR/wiki#markdowneyjr-wiki)
