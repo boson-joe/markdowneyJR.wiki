@@ -11,42 +11,42 @@ Type `:h markdowneyjr` command in Vim to see documentation in there.
 Table of contents
 -----------------
 
-* [Usage]()
-* [Customization]()
-* [Installation]()
-* [License]()
-* [Development]()
-* [Contacts]()
+* [Usage](https://github.com/boson-joe/markdowneyJR/wiki#usage)
+* [Customization](https://github.com/boson-joe/markdowneyJR/wiki#customization)
+* [Installation](https://github.com/boson-joe/markdowneyJR/wiki#installation)
+* [License](https://github.com/boson-joe/markdowneyJR/wiki#license)
+* [Development](https://github.com/boson-joe/markdowneyJR/wiki#development)
+* [Contacts](https://github.com/boson-joe/markdowneyJR/wiki#contacts)
 
 Usage
 -----
 
-[User Guide]() is here to help you start using the plugin.<br>
+[User Guide](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-User-Guide) is here to help you start using the plugin.<br>
 
 Customization
 -------------
 
-To find out how to customize your experience go to [Customization Guide]().<br>
+To find out how to customize your experience go to [Customization Guide](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Customization-Guide).<br>
 
 Installation
 ------------
 
-Guidelines for plugin's installation could be found on [this page]().
+Guidelines for plugin's installation could be found on [this page](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Installation-Guide).
 
 License
 -------
 
-The license this software is distributed on could be found [here]().
+The license this software is distributed on could be found [here](https://github.com/boson-joe/markdowneyJR/blob/master/license.txt).
 
 Development
 -----------
 
-If you would like to participate in plugin's development please visit [Development]() to find out how you could do it.
+If you would like to participate in plugin's development please visit [Development](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-development) to find out how you could do it.
 
 Contacts
 --------
 
-You can find plugin devs's contacts on the [Contacts]() page.
+You can find plugin devs's contacts on the [Contacts](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-contacts) page.
 
 -----
 [Go up]()
