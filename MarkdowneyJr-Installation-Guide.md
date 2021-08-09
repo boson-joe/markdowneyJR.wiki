@@ -1,5 +1,5 @@
-Vimwintab installation guide
-============================
+MarkdowneyJr installation guide
+===============================
 
 [Go to main page]()
 
