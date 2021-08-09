@@ -1,0 +1,47 @@
+Vimwintab installation guide
+============================
+
+[Go to main page]()
+
+This is a guide on installation of [MarkdowneyJr]() Vim plugin.
+
+Table of Contents
+-----------------
+
+* [Requirements]()
+* [Manual]()
+* [Plugin manager]()
+
+Requirements
+-----------
+
+
+
+Manual
+------
+
+You can install the plugin by simply putting the files of the plugin in `plugin/` directory in your `.vim/` directory. One of the commands that could be used is `wget`. Type this in your terminal:
+
+> LINK HERE
+
+To have documentation, do the same with files in `doc/` directory - you need to put them into `doc/` directory in your `.vim/` directory.
+
+Plugin manager
+--------------
+
+You may find plugin managers convenient to install and manage plugins you want in your Vim, including **MarkdowneyJr**.
+
+[**vim-plug**](https://github.com/junegunn/vim-plug)
+
+If you are using **vim-plug** plugin manager, refer to their manual [here](https://github.com/junegunn/vim-plug#usage).
+
+[**Vundle**](https://github.com/VundleVim/Vundle.vim)
+
+If you are using **Vundle** plugin manager, refer to their manual [here](https://github.com/VundleVim/Vundle.vim#quick-start).
+
+[**Pathogen**](https://github.com/tpope/vim-pathogen)
+
+If you are using **Pathogen** plugin manager, refer to their manual [here](https://github.com/tpope/vim-pathogen#installation).
+
+-----
+[Go up]()
