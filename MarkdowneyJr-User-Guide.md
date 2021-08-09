@@ -40,14 +40,12 @@ Works either on text selection or motion (e.g. `<plugin's leader>eiw`).
 + Make line a header (either normal ones or alternative):<br>
 `<plugin's leader>e` in normal mode.<br>
 Works on a current line. 
-
 It will delete a header that already exists for this line.
 
 + Put blockqoutes:<br>
 `<plugin's leader>b` in normal or visual mode.<br>
 Works on each selected line or on a range of lines (e.g. `3<plugin's leader>b` in normal mode).
-
-Will add additional blockquote after any subsequent toggles, but without a space after it.
+It will add additional blockquote after any subsequent toggles, but without a space after it.
 
 + Make unordered list:<br>
 `<plugin's leader>u` in normal or visual mode.<br>
