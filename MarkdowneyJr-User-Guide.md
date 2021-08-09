@@ -35,12 +35,14 @@ Below is the list of all available formatting options at the moment. Please reme
 
 + Emphasise text (cursive, bold or both):<br>
 `<plugin's leader>e` in normal or visual mode.<br>
-Works either on text selection or motion (e.g. `<plugin's leader>eiw`).
+
+&emsp;&emsp; Works either on text selection or motion (e.g. `<plugin's leader>eiw`).
 
 + Make line a header (either normal ones or alternative):<br>
 `<plugin's leader>e` in normal mode.<br>
 Works on a current line. 
-It will delete a header that already exists for this line.
+
+&emsp;&emsp; It will delete a header that already exists for this line.
 
 + Put blockqoutes:<br>
 `<plugin's leader>b` in normal or visual mode.<br>
@@ -53,12 +55,14 @@ Works on each selected line or on a range of lines (e.g. `3<plugin'u leader>u` i
 
 + Make ordered list:<br>
 `<plugin's leader>o` in normal or visual mode.<br>
-Works on each selected line or on a range of lines (e.g. `3<plugin'o leader>o` in normal mode).
+
+&emsp;&emsp; Works on each selected line or on a range of lines (e.g. `3<plugin'o leader>o` in normal mode).
 Lists are particularly interesting as the plugin takes into account already existing lists right next to the place where you want to make a new one. It will toggle between different indentation levels that are already in an existing list, and in case of ordered list it will also adjust numeration. If there is no adjacent list, the plugin would toggle between current level of indentation and with one additional tab (four spaces).
 
 + Insert regular or image link:<br>
 `<plugin's leader>l` in normal or visual mode.<br>
-Works either on text selection or motion (e.g. `<plugin's leader>l2w`).
+
+&emsp;&emsp; Works either on text selection or motion (e.g. `<plugin's leader>l2w`).
 An interesting thing about links is that the plugin is trying to transform the text being selected for the transformation into an absolute path to a file and use this path as a link. For regular files the directory of the current file being edited is encompassed, for images - a directory '/Img' in the directory of the current file. The selected text is becoming a name of such a file. **YOU CAN CHANGE THIS BEHAVIOUR** Please see the [Customization Guide](Customization Guide Wiki) to see how.
 
 A little bit more advanced remaps
