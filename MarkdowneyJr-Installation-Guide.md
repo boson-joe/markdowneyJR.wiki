@@ -22,7 +22,7 @@ Manual
 
 You can install the plugin by simply putting the files of the plugin in `plugin/` directory in your `.vim/` directory. One of the commands that could be used is `wget`. Type this in your terminal:
 
-> LINK HERE
+> wget https://github.com/boson-joe/markdowneyJR/blob/master/plugin/markdowneyjr.vim
 
 To have documentation, do the same with files in `doc/` directory - you need to put them into `doc/` directory in your `.vim/` directory.
 
