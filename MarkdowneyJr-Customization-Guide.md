@@ -12,6 +12,7 @@ Table of contents
 -----------------
 
 + [Links contents](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Customization-Guide#link-contents)
++ [Time between keystrokes]()
 + [Remaps](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Customization-Guide#remaps)
 
 -----
@@ -48,6 +49,17 @@ To actually change the contents of the path, you need to do two things:
 
 After that you will have all regular links in a form that you want. Repeat the same for image links, if you'd like to.
 
+
+Time between keystrokes
+-----------------------
+
+You can set the time the plugin would wait for subsequent keystrokes to toggle the available options. Write this in your `vimrc`:
+
+        let g:MARKDOWNEYJR_time_for_repeated_action = <desired time>
+
+`<desired time>` should be set to an integer, which is time in milliseconds.
+
+Default time is `1600` milliseconds.
 
 Remaps
 ------
