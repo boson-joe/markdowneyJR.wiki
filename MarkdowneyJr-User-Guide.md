@@ -61,7 +61,7 @@ Lists are particularly interesting as the plugin takes into account already exis
 + Insert regular or image link:<br>
 `<plugin's leader>l` in normal or visual mode.<br>
 Works either on text selection or motion (e.g. `<plugin's leader>l2w`).<br><br>
-An interesting thing about links is that the plugin is trying to transform the text being selected for the transformation into an absolute path to a file and use this path as a link. For regular files the directory of the current file being edited is encompassed, for images - a directory '/Img' in the directory of the current file. The selected text is becoming a name of such  a file. **YOU CAN CHANGE THIS BEHAVIOUR** Please see the [Customization Guide](Customization Guide Wiki) to see how.
+An interesting thing about links is that the plugin is trying to transform the text being selected for the transformation into an absolute path to a file and use this path as a link. For regular files the directory of the current file being edited is encompassed, for images - a directory '/Img' in the directory of the current file. The selected text is becoming a name of such  a file. **YOU CAN CHANGE THIS BEHAVIOUR**. Please see the [Customization Guide](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Customization-Guide) to see how.
 
 A little bit more advanced remaps
 -------------------------------
