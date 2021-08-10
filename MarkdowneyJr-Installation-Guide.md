@@ -14,7 +14,7 @@ Table of Contents
 
 Requirements
 -----------
-
+To make sure the plugin works properly, we suggest you to check that your Vim has version 8.2 or higher (:echo v:version >= 802 should print out 1).
 
 
 Manual
