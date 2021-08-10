@@ -33,7 +33,7 @@ Formatting
 
 Below is the list of all available formatting options at the moment. Please remember that the plugin toggles between the options when you hit the same stroke multiple times. When selection or motion is given, or you accidentally moved your cursor to the other place, you don't need to select the text once again or do anything else to toggle - just repeat the keystroke (you will probably need to finish the repeating stroke with `Enter`) in a relevantly short time after the first stroke and the plugin would figure out what to do.
 
-+ Emphasise text (cursive, bold or both):<br>
++ Emphasize text (cursive, bold, both or backtick):<br>
 `<plugin's leader>e` in normal or visual mode.<br>
 
 &emsp;&emsp; Works either on text selection or motion (e.g. `<plugin's leader>eiw`).
