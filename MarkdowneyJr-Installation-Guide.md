@@ -1,16 +1,16 @@
 MarkdowneyJr installation guide
 ===============================
 
-[Go to main page]()
+[Go to main page](https://github.com/boson-joe/markdowneyJR/wiki)
 
-This is a guide on installation of [MarkdowneyJr]() Vim plugin.
+This is a guide on installation of [MarkdowneyJr](https://github.com/boson-joe/markdowneyJR) Vim plugin.
 
 Table of Contents
 -----------------
 
-* [Requirements]()
-* [Manual]()
-* [Plugin manager]()
+* [Requirements](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Installation-Guide#requirements)
+* [Manual](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Installation-Guide#manual)
+* [Plugin manager](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Installation-Guide#plugin-manager)
 
 Requirements
 -----------
