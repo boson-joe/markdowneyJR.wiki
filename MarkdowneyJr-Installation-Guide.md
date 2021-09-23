@@ -44,4 +44,4 @@ If you are using **Vundle** plugin manager, refer to their manual [here](https:/
 If you are using **Pathogen** plugin manager, refer to their manual [here](https://github.com/tpope/vim-pathogen#installation).
 
 -----
-[Go up]()
+[Go up](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Installation-Guide#markdowneyjr-installation-guide)
