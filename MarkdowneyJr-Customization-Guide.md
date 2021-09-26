@@ -14,7 +14,7 @@ Table of contents
 + [Links contents](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Customization-Guide#link-contents)
 + [Time between keystrokes](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Customization-Guide#time-between-keystrokes)
 + [Remaps](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Customization-Guide#remaps)
-+ [YANP integration]()
++ [YANP integration](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Customization-Guide#yanp-integration)
 
 -----
 
