@@ -14,6 +14,7 @@ Table of contents
 + [Links contents](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Customization-Guide#link-contents)
 + [Time between keystrokes](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Customization-Guide#time-between-keystrokes)
 + [Remaps](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-Customization-Guide#remaps)
++ [YANP integration]()
 
 -----
 
@@ -66,6 +67,11 @@ Remaps
 
 Please refer to the relevant sections of the User Guide [here](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-User-Guide#remaps) and [here](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-User-Guide#a-little-bit-more-advanced-remaps) to see how you could interact with the plugin and how to set remaps to your liking.
 
+YANP integration
+----------------
+
+If you would like to get this plugin work with [YANP](https://github.com/boson-joe/YANP) notetaking plugin, please initialize `g:MARKDOWNEYJR_integration_with_YANP` variable to non-zero in your `vimrc`, for example like this:<br>
+>    let g:MARKDOWNEYJR_integration_with_YANP = 1
 
 -----
 
